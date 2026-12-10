@@ -6,7 +6,7 @@
 
 ## 🎯 Scope and objectives
 
-The study forecasts how many bicycles will be available at a station one hour ahead and evaluates the implications for rebalancing. The dataset includes station coordinates for comparing local forecasts with forecasts that use neighboring stations.
+The study compares methods for forecasting hourly bicycle availability at 136 Gira stations in Lisbon. Forecasts are evaluated over ten consecutive 24-hour test periods. The study also examines whether data from neighboring stations improve forecast accuracy and assesses the potential economic benefit of using forecasts to guide bicycle rebalancing.
 
 ## 📊 Dataset coverage
 

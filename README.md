@@ -17,9 +17,7 @@ The study forecasts how many bicycles will be available at a station one hour ah
 | Station-hour records | 2,001,184 |
 | Earliest timestamp | 2021-01-25 13:00 |
 | Latest timestamp | 2023-03-31 21:00 |
-| Records flagged as imputed | 236,602 (11.82%) |
 
-Station series begin on different dates. The study uses the final 240 hours, from 2023-03-21 22:00 through 2023-03-31 21:00, as a common test period.
 
 ## 🗂️ Data file
 

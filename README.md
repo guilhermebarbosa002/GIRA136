@@ -2,7 +2,7 @@
 
 **Gira136** contains the processed hourly time series used in *Short-Term Bike-Sharing Availability Forecasting and Economic Evaluation: Insights from Lisbon’s Gira System*. Each row records bicycle availability at one of Lisbon’s 136 Gira stations for one hour.
 
-[Download the dataset (ZIP)](data/Dataset_Gira_136stations.zip?raw=true)
+[Download the dataset (ZIP)](Dataset_Gira_136stations.zip?raw=true)
 
 ## 🎯 Scope and objectives
 
@@ -50,11 +50,7 @@ print(station[["datetime", "bike_availability", "is_imputed"]].head())
 
 ## 📝 Citation
 
-When using these data, please cite the accompanying study:
-
-Catarina Fontinha, Guilherme Barbosa, Pedro José Pereira, Mónica Gomes, and Paulo Cortez. *Short-Term Bike-Sharing Availability Forecasting and Economic Evaluation: Insights from Lisbon’s Gira System*. Manuscript, 2026.
-
-Dataset citation metadata are available in [CITATION.cff](CITATION.cff).
+More information will be presented later.
 
 ## 📬 Contact
 

@@ -34,7 +34,7 @@ The ZIP contains a single UTF-8 CSV, `Dataset_Gira_136stations.csv`. The authors
 | `latitude` | Station latitude in decimal degrees |
 | `is_imputed` | True if the hourly availability value was imputed |
 
-Original data source: [GIRA Bicicletas de Lisboa — Histórico](https://dados.gov.pt/en/datasets/gira-bicicletas-de-lisboa-historico/).
+Original data source: [GIRA Bicicletas de Lisboa - Histórico](https://dados.gov.pt/en/datasets/gira-bicicletas-de-lisboa-historico/).
 
 ## 🔁 Read the data
 

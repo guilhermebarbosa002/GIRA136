@@ -1,4 +1,4 @@
-# 🚲 Gira136 — Hourly bicycle availability in Lisbon
+# 🚲 Gira136 - Hourly bicycle availability in Lisbon
 
 **Gira136** contains the processed hourly time series used in *Short-Term Bike-Sharing Availability Forecasting and Economic Evaluation: Insights from Lisbon’s Gira System*. Each row records bicycle availability at one of Lisbon’s 136 Gira stations for one hour.
 
